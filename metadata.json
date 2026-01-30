@@ -1,0 +1,7 @@
+{
+  "name": "LearnTrack",
+  "description": "A low-bandwidth, high-precision image analysis tool powered by Gemini. Upload photos for instant, accurate analysis without data hallucinations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
